@@ -13,6 +13,7 @@ The key insight comes from comparing a curtain-free reference image with an affe
 | Muscle striations | small, < 90 px | horizontal bands | `fy ≠ 0` (±90° peak) | preserve |
 
 The two structures are **orthogonal in the frequency domain**, so they can be separated cleanly.
+<img width="1879" height="421" alt="V3_fiber_curtain" src="https://github.com/user-attachments/assets/cbd2d00f-adb3-48f2-b98f-53612d4ebee8" />
 
 ## Method
 
